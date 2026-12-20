@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/oxfmt/configuration_schema.json",
+  "printWidth": 100,
+  "singleQuote": true,
+  "trailingComma": "es5",
+  "ignorePatterns": ["dist/**", ".expo/**", ".agents/**", "assets/**"],
+  "sortPackageJson": false,
+  "sortImports": {
+    "newlinesBetween": true,
+    "customGroups": [
+      {
+        "groupName": "alias",
+        "elementNamePattern": ["@/**"]
+      }
+    ],
+    "groups": ["builtin", "external", "alias", "parent", "sibling", "index", "unknown"]
+  }
+}
